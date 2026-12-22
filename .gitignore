@@ -1,0 +1,10 @@
+data/raw/
+data/fvs/
+data/*.duckdb
+data/*.db
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+*.out
+*.key
